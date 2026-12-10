@@ -1,4 +1,4 @@
-# Wifi-Chat-App (copy&paste)
+# Wifi-Chat-App 
 
 Basic local chatting and communication with no internet bills. Built with Flutter, supporting zero-setup peer-to-peer room creation, hotspot hosting, direct Wi-Fi discovery, file sharing, and group messaging.
 
